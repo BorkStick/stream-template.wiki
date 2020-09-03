@@ -1,5 +1,6 @@
 hotkeys make it easier to switch between scenes while doing something while streaming 
 
+i don't bind a hotkey for start/stop stream just to prevent any accidents  
 ## keys
 
 - `ctlr + shift + F4` ending
