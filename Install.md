@@ -3,6 +3,10 @@ how to install
 ### OBS Studio
 
 **Import Profile:**
+Profile is settings and stuff
+Audio Video Settings
+Output Settings
+Hotkeys
 
 Profile > Import
 
