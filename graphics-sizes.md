@@ -1,12 +1,12 @@
 ## Twitch
 
 ### Graphic Size
-Profile Photo	800 x 800 px
-Profile Banner	1920 x 480 px
-Video Player Banner	1920 x 1080 px
-Video Thumbnail	1280 x 720 px
-Cover Image	380 x 1200 px
-Info Panels	320 x 200 px
+- Profile Photo	800 x 800 px
+- Profile Banner	1920 x 480 px
+- Video Player Banner	1920 x 1080 px
+- Video Thumbnail	1280 x 720 px
+- Cover Image	380 x 1200 px
+- Info Panels	320 x 200 px
 
 
 ## Youtube
