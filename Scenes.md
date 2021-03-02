@@ -2,11 +2,11 @@ Scenes for OBS
 
 ## Scenes
 - Stream Starting - background with starting text
-![Ending](IMAGES/Scenes/Ending.png "Ending")
+![Ending](https://github.com/BorkStick/stream-template/blob/master/IMAGES/Scenes/Ending.png "Ending")
 - Stream Ending - background with ending text
-![Offline](/IMAGES/Scenes/Offline.png "Offline")
+![Offline](https://github.com/BorkStick/stream-template/blob/master/IMAGES/Scenes/Offline.png "Offline")
 - Stream BRB - background with afk text
-![BRB](/IMAGES/Scenes/BRB.png "BRB")
+![BRB](https://github.com/BorkStick/stream-template/blob/master/IMAGES/Scenes/BRB.png "BRB")
 
 - Desktop - desktop with cam overlay
 ![Desktop](/IMAGES/Scenes/Desktop.png "Desktop")
