@@ -9,11 +9,11 @@ Scenes for OBS
 ![BRB](https://github.com/BorkStick/stream-template/blob/master/IMAGES/Scenes/BRB.png "BRB")
 
 - Desktop - desktop with cam overlay
-![Desktop](/IMAGES/Scenes/Desktop.png "Desktop")
+![Desktop](https://github.com/BorkStick/stream-template/blob/master/IMAGES/Scenes/Desktop.png "Desktop")
 - Game - game with cam overlay 
-![Game](/IMAGES/Scenes/Game.png "Game")
+![Game](https://github.com/BorkStick/stream-template/blob/master/IMAGES/Scenes/Game.png "Game")
 - Full-Cam- fullcam 
-![Full-Cam](/IMAGES/Scenes/Full-Cam.png "Full-Cam")
+![Full-Cam](https://github.com/BorkStick/stream-template/blob/master/IMAGES/Scenes/Full-Cam.png "Full-Cam")
 - _half and half - 2 webcams next to each other could be webcam and game/video/desktop_
 
 ## Overlays
