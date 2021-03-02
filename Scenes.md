@@ -11,7 +11,7 @@ Scenes for OBS
 - Desktop - desktop with cam overlay
 ![Desktop](https://github.com/BorkStick/stream-template/blob/master/IMAGES/Scenes/Desktop.png "Desktop")
 - Game - game with cam overlay 
-![Game](https://github.com/BorkStick/stream-template/blob/master/IMAGES/Scenes/Game.png "Game")
+![Game](https://github.com/BorkStick/stream-template/blob/master/IMAGES/Scenes/Game-with-Cam.png "Game")
 - Full-Cam- fullcam 
 ![Full-Cam](https://github.com/BorkStick/stream-template/blob/master/IMAGES/Scenes/Full-Cam.png "Full-Cam")
 - _half and half - 2 webcams next to each other could be webcam and game/video/desktop_
