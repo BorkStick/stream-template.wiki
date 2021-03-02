@@ -16,6 +16,9 @@ Scenes for OBS
 ![Full-Cam](https://github.com/BorkStick/stream-template/blob/master/IMAGES/Scenes/Full-Cam.png "Full-Cam")
 - _half and half - 2 webcams next to each other could be webcam and game/video/desktop_
 ![Half-Cam-with-Half-Cam](https://github.com/BorkStick/stream-template/blob/master/IMAGES/Scenes/Half-Cam-with-Half-Cam.png "Half-Cam-with-Half-Cam")
+- Half-Cam-with-Game 
+![Half-Cam-with-Game](https://github.com/BorkStick/stream-template/blob/master/IMAGES/Scenes/Half-Cam-with-Game.png "Half-Cam-with-Game")
+
 
 ## Overlays
 
