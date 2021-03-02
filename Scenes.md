@@ -2,7 +2,7 @@ Scenes for OBS
 
 ## Scenes
 - Stream Starting - background with starting text
-![Ending](https://github.com/BorkStick/stream-template/blob/master/IMAGES/Scenes/Ending.png "Ending")
+![Ending](https://github.com/BorkStick/stream-template/blob/master/IMAGES/Scenes/Online.png "Online")
 - Stream Ending - background with ending text
 ![Offline](https://github.com/BorkStick/stream-template/blob/master/IMAGES/Scenes/Offline.png "Offline")
 - Stream BRB - background with afk text
@@ -15,6 +15,7 @@ Scenes for OBS
 - Full-Cam- fullcam 
 ![Full-Cam](https://github.com/BorkStick/stream-template/blob/master/IMAGES/Scenes/Full-Cam.png "Full-Cam")
 - _half and half - 2 webcams next to each other could be webcam and game/video/desktop_
+![Half-Cam-with-Half-Cam](https://github.com/BorkStick/stream-template/blob/master/IMAGES/Scenes/Half-Cam-with-Half-Cam.png "Half-Cam-with-Half-Cam")
 
 ## Overlays
 
