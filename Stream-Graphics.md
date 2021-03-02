@@ -5,3 +5,7 @@ Graphics for the stream
 
 - Background 
 ![](https://github.com/BorkStick/stream-template-2020/blob/master/IMAGES/OBS/background.svg)
+
+
+- 50% Vertical Split
+- 50% Horizontal Split
