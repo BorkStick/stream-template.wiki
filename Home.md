@@ -8,5 +8,5 @@ home
 [hotkeys](hotkeys)
 [install](install)
 [scenes](scenes)
-[stream graphics](stream graphics)
-[twitch graphics](twitch graphics)
+[stream-graphics](stream-graphics)
+[twitch-graphics](twitch-graphics)
