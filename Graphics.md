@@ -1,2 +1,3 @@
+- [graphics-sizes](graphics-sizes)
 - [stream-graphics](stream-graphics)
 - [twitch-graphics](twitch-graphics)
