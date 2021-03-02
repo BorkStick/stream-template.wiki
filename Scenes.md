@@ -19,6 +19,11 @@ Scenes for OBS
 - Half-Cam-with-Game 
 ![Half-Cam-with-Game](https://github.com/BorkStick/stream-template/blob/master/IMAGES/Scenes/Half-Cam-with-Game.png "Half-Cam-with-Game")
 
+- 1x2-CAM
+![1x2-CAM](https://github.com/BorkStick/stream-template/blob/master/IMAGES/Scenes/1x2-CAM.png "1x2-CAM")
+
+- 2x2-CAM
+![2x2-CAM](https://github.com/BorkStick/stream-template/blob/master/IMAGES/Scenes/2x2-CAM.png "2x2-CAM")
 
 ## Overlays
 
