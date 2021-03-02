@@ -7,7 +7,8 @@
 - Video Thumbnail	1280 x 720 px
 - Cover Image	380 x 1200 px
 - Info Panels	320 x 200 px
-
+- Avatar 200 x 200 px
+- Banner  1920 x 480 px
 
 ## Youtube
 
