@@ -2,7 +2,7 @@ Scenes for OBS
 
 ## Scenes
 - Stream Starting - background with starting text
-![Ending](../IMAGES/Scenes/Ending.png "Ending")
+![Ending](IMAGES/Scenes/Ending.png "Ending")
 - Stream Ending - background with ending text
 ![Offline](/IMAGES/Scenes/Offline.png "Offline")
 - Stream BRB - background with afk text
