@@ -1,5 +1,7 @@
 Graphics for twitch
+
 Located in the `stream-template/IMAGES/Twitch/` folder
+
 Contains Illustrator files for the following things a twitch channel needs
 
 
