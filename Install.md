@@ -11,7 +11,7 @@ Hotkeys
 Profile > Import
 
 ```
-stream-template-2020/OBS/Profile
+stream-template/OBS/Profile
 ```
 
 **Import Scenes:**
@@ -19,27 +19,27 @@ stream-template-2020/OBS/Profile
 Scene Collection > Import
 
 ```
-stream-template-2020/OBS/Scene Collection/OBS_TEMPLATE__Twitch__1080__2020.json
+stream-template/OBS/Scene Collection/OBS_TEMPLATE__Twitch__1080__2020.json
 ```
 
 **Import Graphics:**
 
-Run a search and replace on `/STREAM-TEMPLATE-2020/OBS/Scene Collection/OBS_TEMPLATE__Twitch__1080__2020.json`
+Run a search and replace on `/STREAM-TEMPLATE/OBS/Scene Collection/OBS_TEMPLATE__Twitch__1080.json`
 
 - search for 
 ```
-C:/Users/USERNAME/STREAM-TEMPLATE-2020
+C:/Users/USERNAME/STREAM-TEMPLATE
 ```
  - replace with your username 
 ```
-C:/Users/YOUR_USERNAME/STREAM-TEMPLATE-2020
+C:/Users/YOUR_USERNAME/STREAM-TEMPLATE
 ```
 
 or
 
-Go to the `SOURCES` scene in OBS and manualy change location for all the files to match your folder location
+Go to the `SOURCES` scene in OBS and manually change location for all the files to match your folder location
 
 eg.
 ```
-c:/Users/USER/stream-template-2020/IMAGES/OBS/*.svg
+c:/Users/USER/stream-template/IMAGES/OBS/*.svg
 ```
