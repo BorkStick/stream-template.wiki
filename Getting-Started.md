@@ -8,6 +8,7 @@ things to do once its installed
 - add camera
 - add mic 
 - customize svg colors
+- add stream labs overlay stuff
 
 ### Checking the source files 
 
@@ -29,3 +30,12 @@ things to do once its installed
 - save
 - reload
 you should see the newly updated colors reflected in the scenes
+
+### Adding Streamlabs Overlays 
+- login to streamlabs
+- get URL for overlays 
+- open OBS 
+- go to `streamlabs overlays` in the overlays section of the scenes
+- double click the `SL-*` source in the list
+- paste in the URL for that api
+- test
