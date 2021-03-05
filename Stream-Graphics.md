@@ -13,6 +13,14 @@ Graphics for the stream
 - 50% Vertical Split
 - 50% Horizontal Split
 
+- animated twitch lower third - TODO
+- animated youtube lower third - TODO
+- animated instagram lower third - TODO
+- animated facebook lower third - TODO
+- animated myspace lower third - TODO
+
+- animated stinger transitions - TODO
+
 You can change the colors of the background, cam overlay etc by editing the SVG code
 
 
