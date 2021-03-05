@@ -2,7 +2,7 @@ how to install
 
 ## OBS Studio
 
-**Import Profile:**
+### Import Profile:
 Profile is settings and stuff
 Audio Video Settings
 Output Settings
@@ -14,7 +14,7 @@ Profile > Import
 stream-template/OBS/Profile
 ```
 
-**Import Scenes:**
+### Import Scenes:
 
 Scene Collection > Import
 
@@ -22,8 +22,8 @@ Scene Collection > Import
 stream-template/OBS/Scene Collection/OBS_TEMPLATE__Twitch__1080.json
 ```
 
-### Graphics 
-**Import Graphics:**
+
+### Import Graphics:
 
 Run a search and replace on `/STREAM-TEMPLATE/OBS/Scene Collection/OBS_TEMPLATE__Twitch__1080.json`
 
