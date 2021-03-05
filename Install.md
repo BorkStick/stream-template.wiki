@@ -19,7 +19,7 @@ stream-template/OBS/Profile
 Scene Collection > Import
 
 ```
-stream-template/OBS/Scene Collection/OBS_TEMPLATE__Twitch__1080__2020.json
+stream-template/OBS/Scene Collection/OBS_TEMPLATE__Twitch__1080.json
 ```
 
 **Import Graphics:**
