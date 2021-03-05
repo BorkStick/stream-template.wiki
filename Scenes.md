@@ -8,8 +8,10 @@ Scenes for OBS
 - Stream BRB - background with afk text
 ![BRB](https://github.com/BorkStick/stream-template/blob/master/IMAGES/Scenes/BRB.png "BRB")
 
-- Desktop - desktop with cam overlay
+- Desktop - desktop 
 ![Desktop](https://github.com/BorkStick/stream-template/blob/master/IMAGES/Scenes/Desktop.png "Desktop")
+- Desktop - desktop with cam overlay
+![Desktop-with-Cam](https://github.com/BorkStick/stream-template/blob/master/IMAGES/Scenes/Desktop-with-Cam.png "Desktop-with-Cam")
 - Game - game with cam overlay 
 ![Game](https://github.com/BorkStick/stream-template/blob/master/IMAGES/Scenes/Game-with-Cam.png "Game")
 - Full-Cam- fullcam 
