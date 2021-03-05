@@ -1,6 +1,6 @@
 how to install
 
-### OBS Studio
+## OBS Studio
 
 **Import Profile:**
 Profile is settings and stuff
