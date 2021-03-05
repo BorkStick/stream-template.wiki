@@ -1,4 +1,4 @@
-Welcome to the stream-template-2020 wiki!
+Welcome to the stream-template wiki!
 
 
 home
