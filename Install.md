@@ -22,6 +22,7 @@ Scene Collection > Import
 stream-template/OBS/Scene Collection/OBS_TEMPLATE__Twitch__1080.json
 ```
 
+### Graphics 
 **Import Graphics:**
 
 Run a search and replace on `/STREAM-TEMPLATE/OBS/Scene Collection/OBS_TEMPLATE__Twitch__1080.json`
