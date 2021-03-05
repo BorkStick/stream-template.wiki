@@ -21,11 +21,11 @@ things to do once its installed
 ### Adding Mic
 
 ### Customizing SVG Colors
-find SVG file you wish to customize `background.svg`
-open SVG using text editor 
-find line showing hex color for the image `#FFFFFF`
-use color picker or color pallet to find your colors
-replace hex color on SVG with your color in hex format `#F60B0B`
-save
-reload
-you should see the newly updated colors reflected in their scenes
+- find SVG file you wish to customize `background.svg`
+- open SVG using text editor 
+- find line showing hex color for the image `#FFFFFF`
+- use color picker or color pallet to find your colors
+- replace hex color on SVG with your color in hex format `#F60B0B`
+- save
+- reload
+you should see the newly updated colors reflected in the scenes
